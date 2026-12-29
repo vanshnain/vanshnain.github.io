@@ -119,3 +119,5 @@ const MetroAnnouncements = (() => {
     };
 
 })();
+
+window.MetroAnnouncements = MetroAnnouncements;
