@@ -1,3 +1,5 @@
+import './announcements.js';
+
 
 import * as THREE from 'three';
 
